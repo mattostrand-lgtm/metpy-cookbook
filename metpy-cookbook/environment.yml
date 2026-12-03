@@ -1,0 +1,17 @@
+name: metpy-cookbook
+channels:
+  - conda-forge
+dependencies:
+  - cartopy
+  - geopandas
+  - jupyterlab
+  - jupyterlab-myst
+  - matplotlib
+  - metpy
+  - mystmd
+  - numpy
+  - pandas
+  - scipy
+  - siphon
+  - xarray
+  - netcdf4
